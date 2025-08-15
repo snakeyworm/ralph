@@ -1,0 +1,181 @@
+{
+  "active_marketplaces": ["etsy", "ebay", "facebook", "amazon", "shopify", "gumroad", "redbubble", "saatchi_art", "streetlib"],
+  "active_fulfillment": ["gelato", "printful", "lulu", "kdp_queue", "digital_delivery"],
+  "default_fulfillment": "gelato",
+  "auto_process": true,
+  "batch_size": 10,
+  "file_watchers": {
+    "enabled": true,
+    "directories": ["images", "uploads", "dropbox"],
+    "poll_interval": 60
+  },
+  "marketplace_settings": {
+    "etsy": {
+      "enabled": true,
+      "auto_renew": true,
+      "default_shipping_template": 1
+    },
+    "ebay": {
+      "enabled": true,
+      "listing_duration": "GTC",
+      "return_policy_id": null
+    },
+    "facebook": {
+      "enabled": true,
+      "catalog_id": null
+    },
+    "amazon": {
+      "enabled": true,
+      "seller_id": null,
+      "use_handmade": false,
+      "notes": "Requires manual upload or Seller Central access"
+    },
+    "shopify": {
+      "enabled": true,
+      "shop_url": "your-shop.myshopify.com",
+      "auto_fulfill": true
+    },
+    "gumroad": {
+      "enabled": true,
+      "enable_affiliates": true,
+      "affiliate_commission": 30
+    },
+    "redbubble": {
+      "enabled": true,
+      "default_markup": 30,
+      "enable_all_products": false
+    },
+    "saatchi_art": {
+      "enabled": true,
+      "artist_tier": "emerging",
+      "ready_to_hang": true
+    },
+    "streetlib": {
+      "enabled": true,
+      "books_only": true,
+      "distribute_to": ["apple_books", "google_play", "kobo", "barnes_noble", "scribd", "overdrive"],
+      "exclude_amazon": true,
+      "amazon_handled_separately": true,
+      "drm_enabled": false,
+      "preview_percentage": 10
+    }
+  },
+  "fulfillment_settings": {
+    "gelato": {
+      "default_product_type": "canvas",
+      "default_sizes": [[16, 20], [24, 36], [30, 40]]
+    },
+    "printful": {
+      "default_product_type": "canvas",
+      "sync_variants": true
+    },
+    "lulu": {
+      "default_trim_size": "6x9",
+      "default_book_type": "paperback",
+      "color_interior": false
+    },
+    "digital_delivery": {
+      "auto_deliver": true,
+      "send_receipt": true
+    }
+  },
+  "processor_settings": {
+    "image": {
+      "min_size": 2000,
+      "optimize": true,
+      "quality": 95
+    },
+    "video": {
+      "min_resolution": 720,
+      "default_codec": "h264"
+    },
+    "document": {
+      "convert_to_image": true,
+      "dpi": 300
+    },
+    "book": {
+      "max_size_mb": 100,
+      "convert_to_epub": false,
+      "convert_to_pdf": false
+    }
+  },
+  "marketplace_capabilities": {
+    "etsy": {
+      "supports_physical": true,
+      "supports_digital": true,
+      "supports_books": false,
+      "digital_delivery": "native",
+      "notes": "Digital downloads supported natively, great for art prints"
+    },
+    "ebay": {
+      "supports_physical": true,
+      "supports_digital": false,
+      "supports_books": true,
+      "notes": "Auction or fixed price, good for collectibles"
+    },
+    "facebook": {
+      "supports_physical": true,
+      "supports_digital": false,
+      "supports_books": true,
+      "notes": "Facebook Shop and Marketplace integration"
+    },
+    "amazon": {
+      "supports_physical": true,
+      "supports_digital": true,
+      "supports_books": true,
+      "fulfillment": "manual_queue",
+      "notes": "Handmade for art, KDP for books, manual listing required"
+    },
+    "shopify": {
+      "supports_physical": true,
+      "supports_digital": true,
+      "supports_books": true,
+      "digital_delivery": "app",
+      "notes": "Your own storefront, full control"
+    },
+    "gumroad": {
+      "supports_physical": false,
+      "supports_digital": true,
+      "supports_books": true,
+      "digital_delivery": "native",
+      "notes": "Best for digital products, courses, ebooks"
+    },
+    "redbubble": {
+      "supports_physical": true,
+      "supports_digital": false,
+      "supports_books": false,
+      "fulfillment": "integrated",
+      "notes": "Print-on-demand marketplace, handles everything"
+    },
+    "saatchi_art": {
+      "supports_physical": true,
+      "supports_digital": false,
+      "supports_books": false,
+      "premium": true,
+      "notes": "High-end art marketplace, curator review required"
+    },
+    "streetlib": {
+      "supports_physical": false,
+      "supports_digital": false,
+      "supports_books": true,
+      "books_only": true,
+      "distribution_channels": ["apple_books", "google_play", "kobo", "barnes_noble", "scribd", "overdrive"],
+      "excludes_amazon": true,
+      "notes": "Global book distribution to 200+ stores (excluding Amazon), ebooks and print books only"
+    }
+  },
+  "digital_storage": {
+    "backend": "local",
+    "bucket": "digital-products",
+    "cdn_url": "",
+    "download_expiry_hours": 24,
+    "max_downloads": 5
+  },
+  "book_settings": {
+    "default_formats": ["paperback", "ebook"],
+    "default_trim_size": "6x9",
+    "default_fulfillment": "lulu",
+    "use_kdp_for_amazon": true,
+    "isbn_provider": "lulu"
+  }
+}

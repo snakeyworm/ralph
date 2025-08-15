@@ -1,0 +1,26 @@
+{
+  "title": "The Art of Programming",
+  "author": "John Doe",
+  "description": "A comprehensive guide to modern programming practices",
+  "product_type": "book",
+  "price": 19.99,
+  "tags": ["programming", "technology", "education"],
+  "isbn": "978-0-123456-78-9",
+  "formats": ["paperback", "hardcover", "ebook"],
+  "paperback_price": 19.99,
+  "hardcover_price": 29.99,
+  "ebook_price": 9.99,
+  "page_count": 350,
+  "trim_size": "6x9",
+  "color_interior": false,
+  "fulfillment": "lulu",
+  "marketplaces": ["amazon", "woocommerce"],
+  "use_kdp": true,
+  "metadata": {
+    "genre": "technology",
+    "publisher": "Self",
+    "publication_date": "2024-01-01",
+    "language": "en",
+    "categories": ["Computers & Technology", "Programming"]
+  }
+}
